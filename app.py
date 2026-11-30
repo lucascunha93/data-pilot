@@ -127,4 +127,7 @@ def conversa() -> None:
                                    {"role": "assistant", "content": texto, "chamadas": chamadas}]
 
 
-painel() if menu == "Painel" else conversa()
+if menu == "Painel":
+    painel()
+else:
+    conversa()
