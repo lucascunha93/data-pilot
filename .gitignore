@@ -1,0 +1,8 @@
+# Segredos: só o .env.example vai para o repositório
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
