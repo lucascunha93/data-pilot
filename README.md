@@ -6,7 +6,21 @@ Painel de vendas em Python que também conversa: você pergunta em português, e
 
 Projeto do desafio **Data Pilot** da DIO (trilha Santander · Dados com Python e IA).
 
-<!-- PRINTS -->
+## Prints
+
+O app rodando localmente com `streamlit run app.py`.
+
+**Painel com a base completa**
+![Painel](docs/prints/01_painel.jpg)
+
+**Painel filtrado pela categoria Eletrônicos**
+![Painel filtrado por Eletrônicos](docs/prints/02_painel_eletronicos.jpg)
+
+**Conversa: os números do chat são os mesmos do painel** (ticket médio R$ 1.307,58 e cancelamento de 11,97% em Eletrônicos)
+![Conversa](docs/prints/03_conversa.jpg)
+
+**Uma pergunta, duas ferramentas:** o modelo chamou `resumo_periodo(2025-11-01, 2025-11-30)` e `top_cidades(n=3)`, e o expansor mostra os argumentos e o resultado de cada uma
+![Ferramentas usadas](docs/prints/04_conversa_ferramentas.jpg)
 
 ---
 
@@ -137,7 +151,7 @@ Fiz os quatro caminhos sugeridos no fim das aulas:
 1. **Métrica nova: receita média por cliente.** Fica no painel (card) e no chat (ferramenta `receita_media_por_cliente`).
 2. **Gráfico novo: as 5 cidades que mais vendem.** Fica no painel (barras horizontais) e no chat (`top_cidades`, com o parâmetro `n`).
 3. **Intenção nova com parâmetro de período: `resumo_periodo(data_inicio, data_fim)`.** O modelo converte "novembro" ou "primeiro trimestre" em datas. O painel ganhou um filtro de período e todas as métricas passaram a aceitar categoria e datas.
-4. **Portfólio:** este README, os prints, 16 testes automatizados e o expansor "Ferramentas usadas" no chat, que mostra de onde veio cada número.
+4. **Portfólio:** este README, os prints em [`docs/prints`](docs/prints), 16 testes automatizados e o expansor "Ferramentas usadas" no chat, que mostra de onde veio cada número.
 
 ### Os números do chat batem com os do painel
 
